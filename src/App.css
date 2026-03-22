@@ -91,6 +91,80 @@ height: 20vh;
 }
  
 
+@media (max-width: 768px){
+
+  /* Header */
+  .header{
+    justify-content:center;
+    padding:10px;
+  }
+
+  .header p{
+    font-size:22px;
+  }
+
+  .logo{
+    width:40px;
+    height:40px;
+  }
+
+  /* Hero */
+  .hero{
+    padding:20px;
+    text-align:center;
+  }
+
+  .hero-title{
+    font-size:28px;
+  }
+
+  .hero-subtitle{
+    font-size:14px;
+  }
+
+  /* Search */
+  .search-container{
+    width:100%;
+    max-width:100%;
+  }
+
+  .search-input{
+    font-size:14px;
+  }
+
+  .search-button{
+    padding:8px 14px;
+    font-size:14px;
+  }
+
+  /* Background image adjust */
+  body{
+    background-position:center;
+  }
+}
+
+@media (max-width: 480px){
+
+  .hero-title{
+    font-size:22px;
+  }
+
+  .hero-subtitle{
+    font-size:13px;
+  }
+
+  .search-container{
+    flex-direction:column;
+    border-radius:20px;
+  }
+
+  .search-button{
+    width:100%;
+    margin-top:5px;
+    border-radius:20px;
+  }
+}
+
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
